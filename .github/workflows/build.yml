@@ -10,6 +10,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Setup MSBuild
+        uses: microsoft/setup-msbuild@v2
+
       - name: Clone Resolume FFGL SDK
         shell: pwsh
         run: git clone --depth 1 https://github.com/resolume/ffgl.git ffgl-sdk
